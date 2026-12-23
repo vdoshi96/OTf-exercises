@@ -1,6 +1,16 @@
 # OTF Exercise Directory (unofficial)
 
-**Live:** [o-tf-exercises.vercel.app](https://o-tf-exercises.vercel.app)
+**Shelved on December 22, 2026.** The web catalog includes 778 exercises and 1,405 demo videos. The last development snapshot, `647dcc3`, includes the directory polish and dependency fixes. The companion iOS app has its own bundled snapshot.
+
+## Resume development
+
+1. Run `git clone https://github.com/vdoshi96/OTf-exercises.git` and `cd OTf-exercises`.
+2. Use Node.js 22.18 or later. Run `npm ci` and `npm run dev`. Open `http://localhost:3000` and check search, filters, and demo links.
+3. Run `npm test` and `npm run build`. Use `npm run refresh` to preview catalog changes before applying them. The committed catalog works without the old scrape cache. Review the iOS snapshot separately when the catalog changes.
+
+## Overview
+
+**Deployment URL** [o-tf-exercises.vercel.app](https://o-tf-exercises.vercel.app)
 
 In an Orangetheory class the coach calls out a move like "Y-Bell cross catch to
 shoulder press" and you have about ten seconds to work out what it means. This

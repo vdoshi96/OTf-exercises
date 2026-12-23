@@ -6,7 +6,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https:; style-src 'unsafe-inline'">
   <meta name="generator" content="otf-docs-parity/v1">
   <meta name="doc-source" content="README.md">
-  <meta name="doc-source-sha256" content="ffc5aa7e1c6fba26679cda318a694a5bc985fdabaeaa09137357c27be9d2e0b0">
+  <meta name="doc-source-sha256" content="618f950f835802fdaa11f465b3cee09521cfeee1ade4d083399c2e97df2398ea">
   <title>OTF Exercise Directory (unofficial)</title>
   <style>
     :root {
@@ -87,7 +87,15 @@
 <body>
   <main>
 <h1 id="otf-exercise-directory-unofficial">OTF Exercise Directory (unofficial)</h1>
-<p><strong>Live:</strong> <a href="https://o-tf-exercises.vercel.app">o-tf-exercises.vercel.app</a></p>
+<p><strong>Shelved on December 22, 2026.</strong> The web catalog includes 778 exercises and 1,405 demo videos. The last development snapshot, <code>647dcc3</code>, includes the directory polish and dependency fixes. The companion iOS app has its own bundled snapshot.</p>
+<h2 id="resume-development">Resume development</h2>
+<ol>
+<li>Run <code>git clone https://github.com/vdoshi96/OTf-exercises.git</code> and <code>cd OTf-exercises</code>.</li>
+<li>Use Node.js 22.18 or later. Run <code>npm ci</code> and <code>npm run dev</code>. Open <code>http://localhost:3000</code> and check search, filters, and demo links.</li>
+<li>Run <code>npm test</code> and <code>npm run build</code>. Use <code>npm run refresh</code> to preview catalog changes before applying them. The committed catalog works without the old scrape cache. Review the iOS snapshot separately when the catalog changes.</li>
+</ol>
+<h2 id="overview">Overview</h2>
+<p><strong>Deployment URL</strong> <a href="https://o-tf-exercises.vercel.app">o-tf-exercises.vercel.app</a></p>
 <p>In an Orangetheory class the coach calls out a move like &quot;Y-Bell cross catch to
 shoulder press&quot; and you have about ten seconds to work out what it means. This
 site is a searchable directory built for that moment. It pulls the short demo
